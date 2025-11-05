@@ -1,3 +1,4 @@
+
 .App {
   text-align: center;
 }
@@ -7,26 +8,18 @@
   pointer-events: none;
 }
 
+body {
+  background-color: #f9fafc;
+  font-family: "Inter", sans-serif;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
 
-.App-link {
-  color: #61dafb;
-}
 
 @keyframes App-logo-spin {
   from {
@@ -35,4 +28,36 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+/* Dashboard spacing */
+.dashboard-container {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Make sure each card section has consistent spacing */
+.dashboard-container .col-md-3,
+.dashboard-container .col-md-6 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Optional: unify card look */
+.dashboard-container .card,
+.patient-details-card,
+.lab-results-card,
+.vitals-card,
+.diagnostic-list-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(11, 22, 40, 0.04);
+  padding: 20px;
+}
+
+/* Ensure consistent distance from header */
+.main-content {
+  background-color: #f7f9fc;
+  min-height: 100vh;
 }

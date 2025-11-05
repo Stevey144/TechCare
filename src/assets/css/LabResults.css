@@ -1,0 +1,67 @@
+.lab-results-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+}
+
+.lab-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1b1b1b;
+  margin-bottom: 15px;
+}
+
+.lab-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.lab-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 10px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.lab-item:hover {
+  background-color: #f8f8f8;
+}
+
+.lab-item.active {
+  background-color: #f6f8fa; /* matches screenshot for CT Scan row */
+}
+
+.lab-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2e2e2e;
+}
+
+.lab-icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.lab-icon:hover {
+  opacity: 1;
+}
+
+/* Optional: style the scrollbar like in the image */
+.lab-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.lab-list::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}

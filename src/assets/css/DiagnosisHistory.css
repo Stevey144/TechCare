@@ -1,0 +1,89 @@
+.diagnosis-history-card {
+  background: #f5f3fe;
+  border-radius: 16px;
+  padding: 16px 22px;
+  box-shadow: 0 4px 10px rgba(11, 22, 40, 0.03);
+}
+
+.dh-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.dh-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #212121;
+}
+
+.dh-period {
+  font-size: 12px;
+  color: #555;
+}
+
+.dh-chart-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.dh-chart {
+  width: 70%;
+  height: 180px;
+}
+
+.dh-legend {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dh-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.dh-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-top: 5px;
+}
+.dh-dot.systolic {
+  background: #e66fd2;
+}
+.dh-dot.diastolic {
+  background: #8c6fe6;
+}
+
+.dh-label {
+  font-size: 12px;
+  color: #333;
+}
+
+.dh-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #212121;
+}
+
+.dh-status {
+  font-size: 12px;
+  color: #666;
+  display: flex;
+  align-items: center;
+}
+.dh-status.higher::before {
+  content: "▲";
+  color: #e66fd2;
+  margin-right: 3px;
+}
+.dh-status.lower::before {
+  content: "▼";
+  color: #8c6fe6;
+  margin-right: 3px;
+}

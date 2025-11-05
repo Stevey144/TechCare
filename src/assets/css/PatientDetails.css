@@ -1,0 +1,147 @@
+/* Patient details card to match the screenshot */
+
+/* Card shell */
+.patient-details-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 16px rgba(11, 22, 40, 0.04);
+  width: 100%;
+  max-width: 340px; /* similar width to screenshot */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Avatar */
+.pd-avatar-wrap {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+  border: 4px solid rgba(3, 76, 96, 0.03); /* thin border around avatar */
+}
+.pd-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Name */
+.pd-name {
+  margin: 8px 0 18px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0b2540; /* deep navy */
+  text-align: center;
+}
+
+/* Rows */
+.pd-rows {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* slightly larger spacing for clarity */
+  margin-bottom: 18px;
+}
+
+/* Single row: icon bubble + two-line text */
+.pd-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Circular icon background */
+.pd-icon-wrap {
+  background: #f2f7f9; /* light bubble */
+  width: 50px;            /* increased from 40px */
+  height: 50px;           /* increased from 40px */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 50px;
+  box-shadow: 0 1px 0 rgba(8, 18, 30, 0.02) inset;
+}
+.pd-icon-wrap img {
+  width: 26px;            /* increased from 18px */
+  height: 26px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Labels and values */
+.pd-text {
+  display: flex;
+  flex-direction: column;
+}
+.pd-label {
+  font-size: 12px;
+  color: #95a0ac; /* muted label */
+  margin-bottom: 2px;
+}
+.pd-value {
+  font-size: 14px;
+  color: #103044; /* dark value color */
+  font-weight: 600;
+}
+
+/* Show All Information button */
+.pd-button {
+  margin-top: 6px;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 24px;
+  border: none;
+  background: linear-gradient(180deg, #00e6c7 0%, #00d1b0 100%); /* teal gradient */
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 230, 199, 0.12);
+  transition: transform 0.08s ease, background-color 0.2s ease;
+}
+.pd-button:hover {
+  background: linear-gradient(180deg, #00d1b0 0%, #00bca0 100%);
+}
+.pd-button:active {
+  transform: translateY(1px);
+}
+
+/* Empty/loading state */
+.pd-empty {
+  padding: 40px 10px;
+  color: #666;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .patient-details-card {
+    max-width: 100%;
+    padding: 18px;
+  }
+  .pd-avatar-wrap {
+    width: 120px;
+    height: 120px;
+  }
+  .pd-avatar {
+    width: 100px;
+    height: 100px;
+  }
+  .pd-icon-wrap {
+    width: 42px;
+    height: 42px;
+  }
+  .pd-icon-wrap img {
+    width: 22px;
+    height: 22px;
+  }
+}
